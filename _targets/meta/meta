@@ -1,0 +1,9 @@
+name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
+data|stem|f3302d46e9fa4970|14c0abc3329ce191|87a9e290dafa7966|33550471||t20373.3891582735s|s1341b|1341|rds|local|vector|||0.114||
+model|stem|aff2701da6133515|122b7dd8ec340fb3|d19f42e44ef43451|808688450||t20373.3891587181s|s118b|118|rds|local|vector|||0.003||
+plot|stem|03193ba42006f5f4|e9da12e55abf4572|9eb07a4c92524ee2|874984291||t20373.3891594888s|s105844b|105844|rds|local|vector|||0.026||
+file|stem|4752ceb2f667554d|b25e4d0f5477c1f8|2c530c1562a7fbd1|1735323524|data/data.csv|t20373.3890994882s|s2890b|2890|file|local|vector|||0.626||
+report|stem|dfd1989f64382024|05b602e03a24ca4c|a152ceb38bb2606f|787668912|report.html*report.Rmd|t20373.4080525404s|s667766b|667766|file|local|vector|||0.456||
+fit_model|function|3f3c9d2e5cf2eb2b
+get_data|function|5173fe1c70ec019f
+plot_model|function|f296c7fbc90c5466

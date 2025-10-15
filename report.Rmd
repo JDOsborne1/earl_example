@@ -1,0 +1,32 @@
+---
+title: "results report"
+format: html_document
+---
+
+```{r setup}
+library(targets)
+```
+
+
+This is the reporting space for the analysis, and will render the results of the process. 
+
+
+```{r plot_chunk}
+tar_read(plot)
+
+```
+
+And one day much much more. Success
+
+
+Timer Time
+
+Timer Take 2
+
+
+Timer take 3
+
+
+Timer take 4
+
+Timer take 5

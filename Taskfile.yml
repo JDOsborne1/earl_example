@@ -1,0 +1,20 @@
+version: '3'
+
+
+
+tasks:
+    autorun:
+        desc: "Watch repo for changes and rebuild targets set whenever anything changes"
+        cmds:
+            - Rscript -e "library(targets);tar_make()"
+            - xdg-open report.html >/dev/null
+        sources:
+            - 'R/*.R'
+            - 'report.Rmd'
+            - 'data/*.csv'
+            - '_targets.R'
+        watch: true
+        interval: '100ms'
+        silent: true
+
+
